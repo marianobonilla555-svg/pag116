@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Compañeros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registro de Compañeros</h2>
+
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="number" id="edad" placeholder="Edad" required>
+        <input type="text" id="direccion" placeholder="Dirección" required>
+        <input type="tel" id="telefono" placeholder="Teléfono" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+
+        <label>Fotografía:</label>
+        <input type="file" id="foto" accept="image/*" onchange="previsualizarFoto(event)" required>
+
+        <div class="preview">
+            <img id="vistaPrevia" alt="Vista previa">
+        </div>
+
+        <button type="submit">Guardar</button>
+    </form>
+
+    <h3>Compañeros registrados</h3>
+    <ul id="lista"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
